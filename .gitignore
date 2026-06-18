@@ -1,0 +1,9 @@
+/.venv/
+venv/
+__pycache__/
+*.pyc
+test.db
+.env
+.vscode/
+*.sqlite
+.pytest_cache/

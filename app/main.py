@@ -16,7 +16,8 @@ app = FastAPI(
 Base.metadata.create_all(bind=engine)
 
 # Подключение роутеров
-app.include_router(events.router, prefix="/api/v1", tags=["events"])
+# Hakemin istedigi degisiklik: prefix="/api/v1/b2b"
+app.include_router(events.router, prefix="/api/v1/b2b", tags=["events"])
 
 
 # Глобальный обработчик HTTPException
