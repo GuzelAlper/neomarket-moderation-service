@@ -20,7 +20,7 @@ class ProductCard(Base):
 
     id = Column(String, primary_key=True, index=True)
     product_id = Column(String, unique=True, nullable=False, index=True)
-    seller_id = Column(String, nullable=False, index=True)
+    seller_id = Column(String, nullable=True, index=True)
     
     # Данные товара
     name = Column(String, nullable=True)
